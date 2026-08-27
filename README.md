@@ -6,7 +6,7 @@ AI engineer. I build systems that pull structure out of messy documents and orch
 
 ## What I've built
 
-**Mora** (Jan 2026 to present) - AI agentic email platform. Full-stack SaaS cold outreach for founders: multi-tenant organizations, role-based access, Supabase edge functions, Stripe billing, automated domain verification. An Opus 4.6 agent workflow generates personalized outreach at scale, with multi-step sequencing, template placeholders, bulk CSV import and scheduled follow-ups. Unified inbox with email threading, inbound webhook processing and real-time delivery tracking, deployed on AWS Amplify with CI/CD.
+**Mora** (Jan 2026 to May 2026) - AI agentic email platform. Full-stack SaaS cold outreach for founders: multi-tenant organizations, role-based access, Supabase edge functions, Stripe billing, automated domain verification. An Opus 4.6 agent workflow generates personalized outreach at scale, with multi-step sequencing, template placeholders, bulk CSV import and scheduled follow-ups. Unified inbox with email threading, inbound webhook processing and real-time delivery tracking, deployed on AWS Amplify with CI/CD.
 
 **SDS extraction pipeline** (May to Aug 2026) - Built during my AI engineering internship at Valenc. Extracts structured data across all 16 standardized sections of a safety data sheet using AWS, Google DocAI and Claude agent orchestration, cutting analysis from hours of manual review to minutes. *Source belongs to my employer.*
 
